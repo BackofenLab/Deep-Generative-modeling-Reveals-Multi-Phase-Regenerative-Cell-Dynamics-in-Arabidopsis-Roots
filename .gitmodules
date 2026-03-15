@@ -1,0 +1,3 @@
+[submodule "s-vae-pytorch"]
+	path = src/s_vae_pytorch
+	url = https://github.com/nicola-decao/s-vae-pytorch.git

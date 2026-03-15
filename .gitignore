@@ -1,0 +1,14 @@
+Arabidopsis_scRNAseq/
+useless/
+
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.pth
+
+.vscode/
+.venv/
+
+*.png
+*.jpg
+*.jpeg
+*.gif
